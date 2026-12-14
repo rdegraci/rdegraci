@@ -10,6 +10,10 @@ Site and case studies: [rodneydegracia.com](https://rodneydegracia.com)
 
 Current development status: [rodneydegracia.com/status-board](https://rodneydegracia.com/status-board/)
 
+## Research
+
+- [Weight Space IDE](https://rodneydegracia.com/weight-space-ide/): An IDE for changing what a neural network does by writing its weights.
+
 ## Projects
 
 - [LoreBuilder CLI](https://rodneydegracia.com/lorebuilder/): A persistent world you can talk to, built as a Python CLI with RAG, Chroma, and SQLite sessions.
