@@ -16,14 +16,33 @@ Current development status: [rodneydegracia.com/status-board](https://rodneydegr
 
 ## Projects
 
-- [LoreBuilder CLI](https://rodneydegracia.com/lorebuilder/): A persistent world you can talk to, built as a Python CLI with RAG, Chroma, and SQLite sessions.
+### Learning
+
+Bugmiester is a localhost trainer for practising how to spot bugs in Swift code.
+
 - [Bugmiester](https://rodneydegracia.com/bugmiester/): A localhost trainer for spotting Swift bugs, built with Python, FastAPI, and free-text scoring.
+
+### Agent Harness
+
+Monitor is an agent harness that runs a language model in a Python REPL and lets it work in a repository through tools for git, search, editing, tests, and task planning.
+
 - [Monitor](https://rodneydegracia.com/monitor/): A personal AI coding agent CLI, a Python REPL with tools and task planning.
+
+### AI-assisted development
+
+These projects are development tools that use a language model for coding, planning, or optional analysis advice, and most of them keep that model inside limits that the tool itself checks.
+
+- [Mechanicus](https://rodneydegracia.com/mechanicus/): A coding REPL that makes a model's tests fail before the model is allowed to write any code.
 - [ultra-trace](https://rodneydegracia.com/ultra-trace/): Deterministic Swift static analysis that keeps assist and gate as separate steps.
-- [Desktopper](https://rodneydegracia.com/desktopper/): Turns an ordinary-language request into a local schema-driven app with Python, SQLite, and Safari.
 - [Maximus](https://rodneydegracia.com/maximus/): An LLM harness for contest machine learning, with a person approving each training run.
 - [Greenfield](https://rodneydegracia.com/greenfield/): A spec-first harness for building a new app one verified unit at a time.
 - [super-duper](https://rodneydegracia.com/super-duper/): A planning and execution CLI that turns a goal into a hierarchical plan and validated workspace artifacts.
 - [llm-platform](https://rodneydegracia.com/llm-platform/): An LLM tool-calling runtime with a plugin host that works across model providers.
-- [World-Sim](https://rodneydegracia.com/world-sim/): A local narrative simulation with split storage, grounded play modes, and a companion World Builder.
 
+### Python tooling
+
+These projects are local Python applications that use a language model for world-building, narrative play, or building a small app.
+
+- [LoreBuilder CLI](https://rodneydegracia.com/lorebuilder/): A persistent world you can talk to, built as a Python CLI with RAG, Chroma, and SQLite sessions.
+- [World-Sim](https://rodneydegracia.com/world-sim/): A local narrative simulation with split storage, grounded play modes, and a companion World Builder.
+- [Desktopper](https://rodneydegracia.com/desktopper/): Turns an ordinary-language request into a local schema-driven app with Python, SQLite, and Safari.
